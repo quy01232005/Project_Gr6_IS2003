@@ -1,0 +1,293 @@
+/* ============================================================
+   EduNexus Global Stylesheet
+   Override Bootstrap — Must be loaded AFTER bootstrap.min.css
+   ============================================================ */
+
+/* 1. GOOGLE FONTS — Import Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* 2. RESET & BASE */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #2d3748;
+    background-color: #f7f8fc;
+}
+
+/* 3. TYPOGRAPHY */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #1a202c;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }   /* Course title: 24px */
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.1rem; }
+h5 { font-size: 1rem; }
+
+p, li, td, span {
+    font-size: 16px;
+    color: #4a5568;
+}
+
+/* 4. NAVBAR — Override để chuẩn với Quizlet */
+.navbar {
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1) !important;
+    padding: 0.75rem 1.5rem;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: -0.3px;
+}
+
+/* 5. QUIZLET-STYLE CARD */
+.quizlet-card {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.quizlet-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.09);
+    transform: translateY(-2px);
+}
+
+/* Override Bootstrap .card để dùng chung style */
+.card {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+    background-color: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    font-weight: 600;
+    border-radius: 12px 12px 0 0 !important;
+    padding: 0.875rem 1.25rem;
+}
+
+/* 6. BUTTONS — Bo góc nhẹ, màu sắc nhã nhặn theo Quizlet */
+.btn {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 0.875rem;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #4255ff;
+    border-color: #4255ff;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #3344ee;
+    border-color: #3344ee;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(66, 85, 255, 0.3);
+}
+
+.btn-outline-primary {
+    color: #4255ff;
+    border-color: #4255ff;
+}
+
+.btn-outline-primary:hover {
+    background-color: #4255ff;
+    border-color: #4255ff;
+    color: #fff;
+}
+
+.btn-pill {
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+}
+
+.btn-success {
+    background-color: #18c964;
+    border-color: #18c964;
+}
+
+.btn-success:hover {
+    background-color: #12a953;
+    border-color: #12a953;
+}
+
+.btn-warning {
+    background-color: #f5a623;
+    border-color: #f5a623;
+    color: #fff;
+}
+
+.btn-warning:hover {
+    background-color: #e0941a;
+    border-color: #e0941a;
+    color: #fff;
+}
+
+/* 7. ACCORDION (Course Content) */
+.accordion-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px !important;
+    margin-bottom: 8px;
+    overflow: hidden;
+}
+
+.accordion-button {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #1a202c;
+    background-color: #f8fafc;
+    border-radius: 8px !important;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #eff2ff;
+    color: #4255ff;
+    box-shadow: none;
+}
+
+.accordion-button::after {
+    filter: none;
+}
+
+.accordion-button:not(.collapsed)::after {
+    filter: invert(33%) sepia(96%) saturate(3290%) hue-rotate(228deg) brightness(104%);
+}
+
+/* 8. LIST GROUP (Lesson items) */
+.list-group-item {
+    padding: 0.85rem 1.25rem;
+    border-color: #f0f2f5;
+    transition: background-color 0.15s ease;
+}
+
+.list-group-item:hover {
+    background-color: #f7f8fc;
+}
+
+.list-group-item a.lesson-link {
+    font-weight: 500;
+    color: #4255ff;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.list-group-item a.lesson-link:hover {
+    text-decoration: underline;
+}
+
+/* 9. BADGE Override */
+.badge {
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+/* 10. LAYOUT HELPERS */
+.page-container {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+}
+
+/* Responsive: Trên mobile cột phải nhảy xuống dưới cột trái */
+@media (max-width: 991.98px) {
+    .col-sidebar {
+        order: 2;
+    }
+    .col-main {
+        order: 1;
+    }
+}
+
+/* 11. FLASHCARD — Quizlet style */
+.flashcard-scene {
+    perspective: 1000px;
+}
+
+.flashcard-flip {
+    transition: transform 0.5s cubic-bezier(0.4, 0.2, 0.2, 1);
+    transform-style: preserve-3d;
+    cursor: pointer;
+    position: relative;
+    height: 380px;
+}
+
+.flashcard-flip.flipped {
+    transform: rotateY(180deg);
+}
+
+.flashcard-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    font-size: 1.4rem;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.flashcard-face-front {
+    background: #ffffff;
+    border: 2px solid #e2e8f0;
+    color: #1a202c;
+}
+
+.flashcard-face-back {
+    transform: rotateY(180deg);
+    background: #eff2ff;
+    border: 2px solid #c7d2fe;
+    color: #3730a3;
+}
+
+/* 12. SIDEBAR CARD UTILITY */
+.sidebar-card {
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+/* 13. ALERT override */
+.alert {
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+/* 14. PROGRESS BAR */
+.en-progress {
+    height: 8px;
+    border-radius: 4px;
+    background: #e2e8f0;
+    overflow: hidden;
+}
+
+.en-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4255ff, #6875f5);
+    border-radius: 4px;
+    transition: width 0.4s ease;
+}
